@@ -127,7 +127,7 @@ These examples demonstrate both local and long-distance route calculations acros
 Road-Map-and-Route-Finder/
 ├── README.md
 ├── .gitignore
-├── main.cpp
+├── Main Working Program.cpp
 ├── makebmp.cpp
 ├── makebmp.h
 │
@@ -174,7 +174,7 @@ The elevation dataset is divided into three ZIP archives to accommodate reposito
 
 1. Download or clone the repository.
 2. Create a C++ console application in Microsoft Visual Studio.
-3. Add `main.cpp`, `makebmp.cpp`, and `makebmp.h` to the project.
+3. Add `Main Working Program.cpp`, `makebmp.cpp`, and `makebmp.h` to the project.
 4. Extract all three elevation data archives.
 5. Place the required geographic data files in the application's working directory.
 6. Build and run the application.
