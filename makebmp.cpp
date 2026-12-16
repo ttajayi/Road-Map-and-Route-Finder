@@ -3,8 +3,7 @@
 //   YOU DO NOT NEED TO UNDERSTAND WHAT IS HAPPENING IN THIS FILE
 //   There is nothing of algorithmic interest. All it does is allow
 //   you to create a "canvas" to draw on, set any pixel to any colour,
-//   and save the image in the .BMP format. BMP really isn't very
-//   interesting at all, and is extremely inefficient.
+//   and save the image in the .BMP format. 
 
 
 #include <iostream>
